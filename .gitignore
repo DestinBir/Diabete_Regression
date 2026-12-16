@@ -73,3 +73,9 @@ htmlcov/
 
 # Fichiers de sauvegarde
 *~
+# Generated files
+historique.csv
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+venv/
